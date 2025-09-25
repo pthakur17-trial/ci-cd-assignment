@@ -1,0 +1,40 @@
+{
+  "name": "ci-cd-assignment",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "lint": "eslint . --ext .js",
+    "prettier:check": "prettier --check \"**/*.{js,json,md,css}\"",
+    "test": "jest",
+    "test:coverage": "jest --coverage",
+    "build": "node -e \"require('fs').mkdirSync('build',{recursive:true});require('fs').writeFileSync('build/index.html','<!doctype html><title>Build</title><h1>Build success</h1>');\""
+  },
+  "jest": {
+    "coverageThreshold": {
+      "global": {
+        "branches": 80,
+        "functions": 80,
+        "lines": 80,
+        "statements": 80
+      }
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pthakur17-trial/ci-cd-assignment.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/pthakur17-trial/ci-cd-assignment/issues"
+  },
+  "homepage": "https://github.com/pthakur17-trial/ci-cd-assignment#readme",
+  "devDependencies": {
+    "eslint": "^8.57.1",
+    "jest": "^30.1.3",
+    "prettier": "^3.6.2"
+  }
+}
